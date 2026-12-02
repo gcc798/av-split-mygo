@@ -1,0 +1,9 @@
+{
+  "name": "音视频分离助手",
+  "slug": "av-split-mygo",
+  "identifier": "com.guoc.avsplitmygo",
+  "version": "1.0.0",
+  "out": "dist",
+  "ios": { "minimumSystemVersion": "17.0" },
+  "android": { "minSdk": 26 }
+}
